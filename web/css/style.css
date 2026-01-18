@@ -1,7 +1,0 @@
-.custom-profile-image-class {
-    width: 300px; /* Adjust the width as needed for the smaller size */
-    height: 500px; /* Adjust the height as needed for the smaller size */
-    position: absolute;
-    top: 10px; /* Adjust the top distance to position it in the corner */
-    right: 10px; /* Adjust the right distance to position it in the corner */
-}
